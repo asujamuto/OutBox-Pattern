@@ -14,4 +14,4 @@ Backend:
 3. RabbitMQ
 
 Database:
-1. PostgreSQL# OutBox-Pattern
+1. PostgreSQL
